@@ -1,0 +1,74 @@
+body {
+    font-size: 18px;
+    font-family: sans-serif;
+}
+header {
+    margin-left: 20%;
+    margin-right: 20%;
+}
+main {
+    padding-left: 29%;
+    padding-right: 29%;
+    background-color: rgb(214, 214, 214);
+}
+.prev {
+    display: flex;
+    color: white;
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    background-color: rgb(59, 59, 59);
+    font-size: 25px;
+    justify-content: center;
+    align-items: center;
+    padding: 5px;
+    margin-right: 8px;
+}
+
+.box-prev {
+    display: flex;
+    align-items: center;
+}
+.box-prev:hover {
+  cursor: pointer;
+
+}
+
+.box-prev:hover .prev {
+  background-color: #08a88a;
+  color: white;
+}
+
+.box-prev:hover .name-calm {
+  color: #08a88a;
+}
+
+
+.flex-head {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+}
+.flex-head a {
+    text-decoration: none;
+    color: black;
+    font-family: serif;
+    text-align: right;
+}
+.head-links {
+    margin-left: 60%;
+}
+.head-links a:hover  {
+    color: rgb(108, 192, 218)
+}
+.head-main-center-flex {
+    display: flex;
+    justify-content: left;
+    margin-top: 10%;
+    margin-left: 15%;
+    flex-direction: column;
+}
+.head-main-center-flex h1 {
+    font-family: initial;
+    color: rgb(70, 70, 70);
+}
